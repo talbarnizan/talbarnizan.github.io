@@ -1,18 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tal Bar-Nizan, M.Sc. — Occupational Therapist & Researcher</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Tal Bar-Nizan — Occupational therapist, clinician and researcher based in Haifa, Israel. Specializes in rehabilitation, vision rehabilitation and evidence-based practice." />
+    <link rel="author" href="mailto:tal.barr@gmail.com" />
 </head>
 <body>
-    <div class="container">
-        <h1>Hello, I'm [Your Name]</h1>
-        <p>Welcome to my personal website!</p>
-        <button onclick="showMessage()">Click Me</button>
-        <p id="message"></p>
-    </div>
+    <header class="site-header">
+        <div class="wrap">
+                    <div class="brand">
+                        <img src="Tal_pic.jpg" alt="Tal Bar-Nizan" class="avatar" />
+                        <div>
+                            <h1>Tal Bar‑Nizan, M.Sc.</h1>
+                            <p class="subtitle">Occupational Therapist — Clinician & Researcher</p>
+                        </div>
+                    </div>
+                    <nav class="contact">
+                        <div><a href="mailto:tal.barr@gmail.com">tal.barr@gmail.com</a></div>
+                    </nav>
+        </div>
+    </header>
+
+    <main class="wrap main-grid">
+        <section class="about card">
+            <h2>About</h2>
+            <p>
+                Occupational therapist and researcher focused on evidence‑based practice,
+                improving access to innovative rehabilitation tools, and enhancing
+                clinical efficiency. I combine clinical work, research and teaching to
+                promote therapist well‑being and high quality care.
+            </p>
+        </section>
+
+            <section class="summary card">
+                <h2>Selected Roles</h2>
+                <ul>
+                    <li><strong>Occupational Therapist</strong>, Department of Rehabilitation — Bnai Zion Medical Center</li>
+                    <li><strong>Occupational Therapist</strong>, Child Development Center — Clalit Health Services</li>
+                    <li><strong>Co‑founder</strong>, Free Online Visual Rehabilitation Platform</li>
+                </ul>
+            </section>
+
+        <section class="education card">
+            <h2>Education</h2>
+            <p><strong>M.Sc., Occupational Therapy</strong>, Tel Aviv University (2019–2021)</p>
+            <p><strong>B.A., Occupational Therapy</strong>, University of Haifa (2014–2018)</p>
+            <p class="small">Licensed Occupational Therapist, Ministry of Health, Israel</p>
+        </section>
+
+        <section class="publications card">
+            <h2>Selected Publication</h2>
+            <p>
+                Bar‑Nizan, T., Rand, D., &amp; Lahav, Y. (2024). Implementation of evidence‑based practice and burnout among occupational therapists: The role of self‑efficacy. American Journal of Occupational Therapy, 78, 7801205190. <a href="https://doi.org/10.5014/ajot.2024.050426" target="_blank" rel="noopener">doi:10.5014/ajot.2024.050426</a>
+            </p>
+        </section>
+
+        <section class="skills card">
+            <h2>Areas of expertise</h2>
+            <ul class="skills-grid">
+                <li>Vision Rehabilitation</li>
+                <li>Cognitive Rehabilitation</li>
+                <li>Clinical Instruction & Supervision</li>
+                <li>Evidence‑based Practice</li>
+                <li>Pediatric Assessment & Intervention</li>
+                <li>Mindfulness for Therapists</li>
+            </ul>
+        </section>
+
+            <section class="projects card">
+                <h2>Selected Projects & Teaching</h2>
+                <p><strong>Evidence‑Based Practice Workshop</strong> — Co‑designer & facilitator of practical EBP workshop for clinicians (2024).</p>
+                <p><strong>Free Online Visual Rehabilitation Platform</strong> — Co‑founder &amp; co‑designer: accessible resources and tools for clinicians and patients. <a href="https://onr.github.io/Dichoptic_Therapy_Games/" target="_blank" rel="noopener">Platform link</a></p>
+            </section>
+    </main>
+
+        <footer class="site-footer">
+            <div class="wrap">
+                <div>© Tal Bar‑Nizan</div>
+            </div>
+        </footer>
+
     <script src="script.js"></script>
 </body>
 </html>

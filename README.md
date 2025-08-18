@@ -1,15 +1,10 @@
-# My Personal Website
+# Tal Bar-Nizan — Professional website
 
-This is a basic personal website project. It includes:
+Single‑page professional site for Tal Bar‑Nizan, M.Sc. in Occupational Therapy.
 
-- `index.html`: Main page with a simple profile and interactive button
-- `style.css`: Basic styling for the website
-- `script.js`: Simple JavaScript for interactivity
+Files:
+- `index.html` — professional single page with contact, summary, education and selected work
+- `style.css` — responsive styling
+- `script.js` — small interactivity (copy phone to clipboard)
 
-## How to use
-Open `index.html` in your browser to view your website.
-
-## Customization
-- Replace `[Your Name]` in `index.html` with your actual name.
-- Edit `style.css` to change the look and feel.
-- Modify `script.js` to add more interactivity.
+Open `index.html` in a browser to view. To publish to GitHub Pages push the `main` branch to the repository `talbarnizan.github.io`.
