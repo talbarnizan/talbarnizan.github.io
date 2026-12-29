@@ -845,6 +845,12 @@
     }
 
     /* Responsive Breakpoints */
+    @media (max-width: 767px) {
+      :root { --header-offset: 0.75rem; }
+      /* Keep section headings visible on small screens with a wrapped menu. */
+      .site-header { position: relative; top: auto; }
+    }
+
     @media (min-width: 600px) {
       .container {
         padding-inline: 1.5rem;
@@ -1044,6 +1050,7 @@
 
           <h3 class="subsection-heading">Research interests</h3>
           <ul class="interest-list">
+            <li>Occupational therapy</li>
             <li>Evidence-based practice (EBP)</li>
             <li>Implementation science</li>
             <li>AI in healthcare</li>
@@ -1163,9 +1170,9 @@
             <li class="project-item">
               <span class="project-kind">Workshops · 2024 &amp; 2026</span>
               <div class="project-content">
-                <h3>Evidence-based practice workshops</h3>
+                <h3>Evidence-based practice in the age of AI</h3>
                 <p>
-                  Co-designed and facilitated practical workshops for occupational therapists in 2024 and 2026, supporting clinicians in applying evidence-based methods within routine care.
+                  Co-designed and facilitated practical workshops for occupational therapists in 2024 and 2026 on implementing evidence-based practice (EBP) in routine care, including the use of AI tools to support EBP implementation.
                 </p>
               </div>
             </li>
